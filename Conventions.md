@@ -42,7 +42,7 @@ Le nom d'un fichier ou d'une classe doit indiquer **ce qu'il est** (sa nature te
 
 La structure du projet dans lib/ doit suivre cette organisation :
 
-<img width="1048" height="624" alt="image" src="https://github.com/user-attachments/assets/53fea45c-81ba-4b21-8e70-dc57fd5eb599" />
+<img width="1010" height="522" alt="image" src="https://github.com/user-attachments/assets/3f269f23-04a5-48a7-89a7-750ab11a5011" />
 
 ## **4\. Bonnes Pratiques Flutter**
 
