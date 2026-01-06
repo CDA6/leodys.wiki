@@ -6,18 +6,17 @@ Ce document est la source unique de vérité pour le développement.
 ## **🚀 Liens Rapides**
 
 * **Design (UX/UI)** :  
-* **Backlog / Tickets** :  https://github.com/orgs/CDA6/projects/1/views/1
-* **CI/CD & Builds** :   
+* **Backlog / Tickets** :  https://github.com/orgs/CDA6/projects/1/views/1  
 
 ## **🛠 Stack Technique**
 
 * **Framework** : Flutter (Version 3.x)  
 * **Langage** : Dart  
 * **Backend** : Supabase 
-* **State Management** : Provider *(Choisir le bon)*  
+* **State Management** : Provider c'est ce qu'on a vue, se renseigner sur Riverpod  
 * **CI/CD** : GitHub Actions
 
-## **⚡️ Onboarding (Pour les nouveaux devs)**
+## **⚡️ Onboarding **
 
 *Comment lancer le projet en local en 5 minutes :*
 
@@ -26,15 +25,6 @@ Ce document est la source unique de vérité pour le développement.
 3. Générer les fichiers (si nécessaire) : dart run build\_runner build  
 4. Lancer l'app : flutter run
 
-⚠️ **Note importante :** N'oubliez pas de configurer votre fichier .env avec les clés d'API (demander à @LeadDev).
+⚠️ **Note importante :** N'oubliez pas de configurer votre fichier .env avec les clés d'API.
 
-## **📞 L'Équipe**
-
-| Rôle | Nom | Contact |
-| :---- | :---- | :---- |
-| **Product Owner** | \[Ton Prénom\] | @tonpseudo |
-| **Lead Dev** | \[Nom\] | @pseudo |
-| **Designer** | \[Nom\] | @pseudo |
-
-## **🗺 Roadmap Macro**
 
