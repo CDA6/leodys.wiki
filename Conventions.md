@@ -42,23 +42,7 @@ Le nom d'un fichier ou d'une classe doit indiquer **ce qu'il est** (sa nature te
 
 La structure du projet dans lib/ doit suivre cette organisation :
 
-lib/  
-├── config/              \# Routes, Thèmes, Constantes globales  
-│   ├── theme.dart  
-│   └── routes.dart  
-├── data/                \# Couche Data (API, Modèles JSON)  
-│   ├── models/          \# ex: user\_model.dart  
-│   ├── repositories/    \# ex: auth\_repository.dart  
-│   └── services/        \# ex: api\_client.dart (Dio/Http)  
-├── logic/               \# Gestion d'état (Providers/Blocs)  
-│   └── auth/            \# ex: auth\_notifier.dart  
-├── ui/                  \# Tout ce qui est visuel  
-│   ├── screens/         \# Les pages complètes  
-│   │   ├── home/  
-│   │   └── login/  
-│   └── widgets/         \# Les petits composants réutilisables (Boutons, Cards...)  
-└── utils/               \# Fonctions utilitaires (Dates, Formatteurs)  
-    └── date\_formatter.dart
+<img width="1048" height="624" alt="image" src="https://github.com/user-attachments/assets/53fea45c-81ba-4b21-8e70-dc57fd5eb599" />
 
 ## **4\. Bonnes Pratiques Flutter**
 
