@@ -12,6 +12,10 @@
 * \[\[ Notifications au référent CAP Emploi|Spec\_référent_CAP\]\]
 * \[\[ Notifications au référent AGEFIPH|Spec\_référent_AGEFIPH\]\]
 * \[\[ Lecture de l’heure par synthèse vocale|Spec\_heure_par_synthèse\]\]
+* \[\[ Calculatrice visuelle pour la dyscalculie|Spec\_calculatrice\]\]
+* \[\[ Lecteur OCR pour reconnaître le modèle et le type de véhicule via plaque d’immatriculation|Spec\_Immatriculation\]\]
+* \[\[ Accès à une liste de podcasts (France Culture, France Inter) + ajout personnalisé|Spec\_podcast\]\]
+* \[\[ Module pour éviter la confusion droite/gauche|Spec\_gauche_droite\]\]
 
 ### **Technique**
 
