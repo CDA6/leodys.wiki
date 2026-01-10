@@ -3,19 +3,50 @@
 * \[\[🏠 Accueil|Home\]\]  
 * \[\[📐 Conventions & Normes|Conventions\]\]
 
-### **Fonctionnalités**
+## 📱 Menu – Fonctionnalités de l’application
 
-* \[\[ Auth & Biométrie|Spec\_Biometrie\]\]  
-* \[\[Gestion Agenda|Spec\_Agenda\]\]  
-* \[\[ Notifications aux référents handicap|Spec\_référents_handicap\]\]
-* \[\[ Notifications au référent CAP Emploi|Spec\_référent_CAP\]\]
-* \[\[ Notifications au référent AGEFIPH|Spec\_référent_AGEFIPH\]\]
-* \[\[ Lecture de l’heure par synthèse vocale|Spec\_heure_par_synthèse\]\]
-* \[\[ Calculatrice visuelle pour la dyscalculie|Spec\_calculatrice\]\]
-* \[\[ Lecteur OCR pour reconnaître le modèle et le type de véhicule via plaque d’immatriculation|Spec\_Immatriculation\]\]
-* \[\[Lecteur OCR pour reconnaître tout type de texte (y compris manuscrit)|Spec\_ocr_doc\]\]
-* \[\[ Accès à une liste de podcasts (France Culture, France Inter) + ajout personnalisé|Spec\_podcast\]\]
-* \[\[ Module pour éviter la confusion droite/gauche|Spec\_gauche_droite\]\]
+### 🟢 Fonctionnalités prioritaires
+
+- [[Ouverture par empreinte digitale|Spec_Biometrie]]
+- [[Lecture audio des textes scannés (TTS – dyslexie)|Spec_TTS_lecture]]
+- [[Calculatrice visuelle (dyscalculie)|Spec_Calculatrice]]
+- [[Stockage sécurisé de documents confidentiels|Spec_Stockage_Securise]]
+- [[Bloc-notes vocal (SpeechToText / TextToSpeech)|Spec_BlocNotes_Vocal]]
+- [[Saisie des cartes d’abonnement par photo|Spec_Cartes_Abonnement]]
+- [[Cartographie et itinéraires (géolocalisation)|Spec_Cartographie]]
+- [[Notifications aux référents handicap|Spec_Referents_Handicap]]
+- [[Notifications au référent CAP Emploi|Spec_Referent_CAP]]
+- [[Notifications au référent AGEFIPH|Spec_Referent_AGEFIPH]]
+- [[Lecteur OCR – documents & manuscrits|Spec_OCR_Documents]]
+- [[Lecteur OCR – tickets de caisse|Spec_OCR_Tickets]]
+- [[Lecture de l’heure par synthèse vocale|Spec_Heure_TTS]]
+- [[Module anti-confusion droite / gauche|Spec_Gauche_Droite]]
+
+---
+
+### ⚪ Fonctionnalités secondaires
+
+- [[Personnalisation du profil utilisateur|Spec_Profil]]
+- [[Reformulation de texte par IA (TTS)|Spec_Reformulation_IA]]
+- [[Reconnaissance d’objets domestiques par caméra|Spec_Reconnaissance_Objets]]
+- [[Chat vocal avec IA|Spec_Chat_Vocal]]
+- [[Podcasts (France Culture, France Inter, personnalisés)|Spec_Podcast]]
+- [[Lecture vocale de sites institutionnels|Spec_Sites_Officiels]]
+- [[Gestion de l’agenda (Google Agenda)|Spec_Agenda]]
+- [[Alarmes vocales liées à l’agenda|Spec_Alarmes]]
+- [[Gestion des dépenses & aide à la monnaie|Spec_Depenses]]
+- [[OCR – cartes de jeu traditionnelles|Spec_OCR_Cartes_Jeu]]
+- [[OCR – reconnaissance de véhicule par immatriculation|Spec_Immatriculation]]
+- [[Forum communautaire (entraide & témoignages)|Spec_Forum]]
+
+---
+
+### 🔧 Modules transverses
+
+- [[Synthèse vocale (TTS)|Spec_TTS]]
+- [[Reconnaissance vocale (STT)|Spec_STT]]
+- [[Sécurité & chiffrement des données|Spec_Securite]]
+- [[Accessibilité & handicaps cognitifs|Spec_Accessibilite]]
 
 ### **Technique**
 
