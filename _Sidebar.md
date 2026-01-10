@@ -19,5 +19,6 @@
 
 ### **Technique**
 
+* \[\[Gestion des dépendances|Dependance\]\]
 * \[\[🚀 Déploiement CI/CD|Deploiement\]\]  
 * \[\[💾 Base de données|Database\]\]
