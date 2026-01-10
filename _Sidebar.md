@@ -51,5 +51,6 @@
 ### **Technique**
 
 * \[\[Gestion des dépendances|Dependance\]\]
+* \[\[Information Client|InfoClient\]\]
 * \[\[🚀 Déploiement CI/CD|Deploiement\]\]  
 * \[\[💾 Base de données|Database\]\]
