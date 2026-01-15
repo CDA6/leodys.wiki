@@ -3,6 +3,10 @@
 * \[\[🏠 Accueil|Home\]\]  
 * \[\[📐 Conventions & Normes|Conventions\]\]
 
+### **Ressources**
+
+* \[\[Sementics|Sementics\]\]
+
 ## 📱 Menu – Fonctionnalités de l’application
 
 ### 🟢 Fonctionnalités prioritaires
