@@ -6,6 +6,7 @@
 ### **Ressources**
 
 * \[\[Sementics|Sementics\]\]
+* \[\[Gestion des dépendances|Dependance\]\]
 
 ## 📱 Menu – Fonctionnalités de l’application
 
@@ -52,7 +53,6 @@
 
 ### **Technique**
 
-* \[\[Gestion des dépendances|Dependance\]\]
 * \[\[Information Client|InfoClient\]\]
 * \[\[🚀 Déploiement CI/CD|Deploiement\]\]  
 * \[\[💾 Base de données|Database\]\]
