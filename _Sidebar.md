@@ -7,6 +7,8 @@
 
 * \[\[Sementics|Sementics\]\]
 * \[\[Gestion des dépendances|Dependance\]\]
+* \[\[SpeechService|STT/TTS SpeechService usage\]\]
+
 
 ## 📱 Menu – Fonctionnalités de l’application
 
