@@ -91,49 +91,6 @@ class MessageEntity {
 
 ---
 
-## 3. Schéma SQLite (Local / Mobile)
-
-SQLite est typé dynamiquement. Les dates sont stockées en `TEXT` pour une compatibilité maximale avec Dart.
-
-### Table : Referents
-
-```sql
-CREATE TABLE Referents (
-  id TEXT PRIMARY KEY,
-  name TEXT NOT NULL,
-  email TEXT NOT NULL,
-  role TEXT NOT NULL,
-  category TEXT NOT NULL,
-  updated_at TEXT NOT NULL, -- Format ISO-8601
-  deleted_at TEXT          -- NULL ou Format ISO-8601
-);
-```
-
-### Table : Messages
-
-```sql
-CREATE TABLE Messages (
-  id TEXT PRIMARY KEY,
-  referent_id TEXT NOT NULL,
-  referent_name TEXT NOT NULL,
-  subject TEXT NOT NULL,
-  body TEXT NOT NULL,
-  sent_at TEXT NOT NULL,    -- Format ISO-8601
-  updated_at TEXT NOT NULL, -- Format ISO-8601
-  deleted_at TEXT,          -- NULL ou Format ISO-8601
-
-  FOREIGN KEY (referent_id) REFERENCES Referents (id) ON DELETE CASCADE
-);
-```
-
-### Index
-
-```sql
-CREATE INDEX idx_messages_sent_at ON Messages(sent_at DESC);
-```
-
----
-
 ## 4. Schéma PostgreSQL (Serveur)
 
 PostgreSQL utilise des types stricts pour garantir l'intégrité des données.
