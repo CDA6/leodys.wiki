@@ -1,4 +1,4 @@
-# **📱 Projet \[Nom de l'App\] \- Wiki**
+# **📱 Projet \LEODYS \- Wiki**
 
 Bienvenue sur le Wiki technique et fonctionnel de l'application \[Nom de l'App\].  
 Ce document est la source unique de vérité pour le développement.
