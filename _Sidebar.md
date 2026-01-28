@@ -48,6 +48,7 @@
 
 ### 🔧 Modules transverses
 
+- [[Reconnaissance de forme (YOLO)|Spec_YOLO]]
 - [[Synthèse vocale (TTS)|Spec_TTS]]
 - [[Reconnaissance vocale (STT)|Spec_STT]]
 - [[Sécurité & chiffrement des données|Spec_Securite]]
