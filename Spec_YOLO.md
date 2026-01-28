@@ -1,7 +1,6 @@
 # Documentation du Module IA
 
-Ce module fournit les services de détection d'objets (Computer Vision) basés sur **YOLOv8**.  
-Il est maintenu par l'équipe **Data Science**.
+Ce module fournit les services de détection d'objets (Computer Vision) basés sur **YOLOv8** et **YOLO26**.  
 
 ---
 
@@ -19,7 +18,7 @@ Ce service permet d'identifier des **cartes à jouer** à partir d'une photo sta
 | Élément | Détail |
 |--------|--------|
 | **Classe** | `CardModelService` |
-| **Modèle utilisé** | `assets/models/best.tflite` (Custom YOLOv8) |
+| **Modèle utilisé** | `assets/models/best_float32.tflite` (Custom YOLOv8) |
 | **Entrée** | `File` (Image issue de la galerie ou d'une capture photo) |
 | **Sortie** | `List<DetectionResult>` (Label + Confiance + Bounding Box) |
 
@@ -57,7 +56,7 @@ Ce service détecte **80 types d'objets du quotidien** (personnes, chaises, tél
 | Élément | Détail |
 |--------|--------|
 | **Classe** | `DomesticModelService` |
-| **Modèle utilisé** | `assets/models/yolov8n.tflite` (COCO Dataset) |
+| **Modèle utilisé** | `assets/models/yolo26n_float32.tflite` (COCO Dataset) |
 | **Entrée** | `CameraImage` (Flux direct du package `camera`) |
 | **Sortie** | `List<DetectionResult>` |
 
