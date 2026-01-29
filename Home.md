@@ -13,7 +13,7 @@ Ce document est la source unique de vérité pour le développement.
 * **Framework** : Flutter (Version 3.x)  
 * **Langage** : Dart  
 * **Backend** : Supabase 
-* **State Management** : Provider c'est ce qu'on a vue, se renseigner sur Riverpod  
+* **State Management** : Provider c'est ce qu'on a vue, se renseigner sur get it 
 * **CI/CD** : GitHub Actions
 
 ## **⚡️ Onboarding **
